@@ -1,0 +1,3 @@
+name,sku,quantity,buying_price,selling_price,expiry_date
+Amoxicillin 500mg,TEST-AMX,100,120.00,320.00,2027-03-31
+Cetirizine 10mg,TEST-CET,50,45.00,110.00,2027-01-15

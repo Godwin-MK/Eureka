@@ -1,0 +1,20 @@
+{
+        "compilerOptions": {
+                "target": "es2024",
+                "lib": ["es2024", "DOM", "DOM.Iterable"],
+                "module": "preserve",
+                "moduleResolution": "bundler",
+                "types": ["@cloudflare/vitest-plugin/types", "vite/client"],
+                "jsx": "react-jsx",
+                "strict": true,
+                "noEmit": true,
+                "noUnusedLocals": true,
+                "noUnusedParameters": true,
+                "noFallthroughCasesInSwitch": true,
+                "allowImportingTsExtensions": true,
+                "isolatedModules": true,
+                "verbatimModuleSyntax": true,
+                "skipLibCheck": true
+        },
+        "include": ["src", "app/src", "test", "cloudflare.config.ts", ".cloudflare/types"]
+}
